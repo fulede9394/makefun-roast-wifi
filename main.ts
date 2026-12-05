@@ -34,6 +34,7 @@ function validate(text: string): boolean {
   // Note: the roast must stay one line — the sealed gate rejects any newline.
   // One line, one betrayal — no second line to hide in.
   // Full bars, no signal, one line — the roast stays one line.
+  // The signal died, the bars lied — still one line.
   return true;
 }
 
