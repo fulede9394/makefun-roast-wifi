@@ -32,6 +32,7 @@ function validate(text: string): boolean {
   if (text.includes("\n") || text.includes("\r")) return false;
   // Guard: a trailing space would still be one line, but it reads as a second claim.
   // Note: the roast must stay one line — the sealed gate rejects any newline.
+  // One line, one betrayal — no second line to hide in.
   return true;
 }
 
